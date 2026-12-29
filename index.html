@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TopClass TV — Smart Media Player for TV, Mobile &amp; Streaming Boxes</title>
-  <meta name="description" content="TopClass TV is a sleek, fast media player for Smart TVs, Apple TV, Android, iPhone, LG, Samsung, and Roku with full Live TV organization and continuous VOD Season Auto-Play.">
-  <meta property="og:title" content="TopClass TV — One Smart Media Player for Every Screen">
-  <meta property="og:description" content="Instant Live TV controls, Channel &amp; Folder Reordering, Favorites, Catch-Up Archive, and continuous VOD Episode &amp; Season Auto-Play.">
+  <title>TopClass TV — Smart Media Player for Every Screen</title>
+  <meta name="description" content="TopClass TV is a fast, modern media player for LG, Samsung, Apple TV, Android, iPhone, and Roku with full Live TV &amp; VOD organization and continuous Season-to-Season Auto-Play. Media player only — no server provided.">
+  <meta property="og:title" content="TopClass TV — Watch Without Limits. Organize Like a Pro.">
+  <meta property="og:description" content="Zero-blackout screen resize, 24h local cache, full Live TV &amp; VOD folder controls, and automatic Season-to-Season VOD Auto-Play.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://topclass.tv/assets/logo.png">
+  <meta property="og:image" content="https://topclass.tv/assets/app-preview.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="stylesheet" href="styles.css">
@@ -19,11 +19,12 @@
     <div class="container header-inner">
       <a href="index.html" class="brand">
         <img src="assets/logo.png" alt="TopClass TV Logo">
-        <span>TopClass <strong>TV</strong></span>
+        <span class="brand-pill">TOPCLASS</span>
+        <span class="brand-tv">TV</span>
       </a>
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#experience">Experience</a>
-        <a href="#features">Features</a>
+        <a href="#engines">Live TV &amp; VOD</a>
+        <a href="#experience">App Panel</a>
         <a href="#devices">Platforms</a>
         <a href="#faq">FAQ</a>
         <a href="#support">Support</a>
@@ -32,8 +33,8 @@
       <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
     </div>
     <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
-      <a href="#experience" onclick="closeMobileNav()">Live TV &amp; VOD</a>
-      <a href="#features" onclick="closeMobileNav()">Features</a>
+      <a href="#engines" onclick="closeMobileNav()">Live TV &amp; VOD</a>
+      <a href="#experience" onclick="closeMobileNav()">App Panel</a>
       <a href="#devices" onclick="closeMobileNav()">Platforms</a>
       <a href="#faq" onclick="closeMobileNav()">FAQ</a>
       <a href="#support" onclick="closeMobileNav()">Support</a>
@@ -43,313 +44,209 @@
   </header>
 
   <main>
-    <!-- Hero -->
+    <!-- StreamX Neon Glass Hero -->
     <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="eyebrow"><span class="eyebrow-dot"></span> Next-Gen Smart TV &amp; Mobile Player</span>
-          <h1>The Fast, Modern Media Player for <span class="highlight">Every Screen</span></h1>
-          <p class="lead">
-            Designed for effortless living-room viewing. Enjoy smooth Live TV with complete channel &amp; folder customization, plus hands-free VOD series playback that moves seamlessly across episodes and seasons.
-          </p>
-          <div class="cta-row">
-            <a href="#experience" class="btn-primary">
-              <span>Explore App Features</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </a>
-            <a href="#support" class="btn-secondary">Contact Support</a>
-          </div>
-          <div class="hero-metrics">
-            <div>
-              <div class="metric-val">6 Platforms</div>
-              <div class="metric-label">TV, Box &amp; Mobile</div>
-            </div>
-            <div>
-              <div class="metric-val">Zero Blackout</div>
-              <div class="metric-label">Instant Resize</div>
-            </div>
-            <div>
-              <div class="metric-val">Auto-Next</div>
-              <div class="metric-label">Episodes &amp; Seasons</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="tv-stage" aria-label="TopClass TV Real App Interface Preview">
-          <div class="tv-glow"></div>
-          <div class="tv-frame">
-            <div class="tv-screen-photo-wrap">
-              <img src="assets/app-preview.jpg" alt="TopClass TV App — Live TV, VOD, and Settings" class="tv-screen-photo">
-            </div>
-            <div class="tv-screen-caption">
-              <span><span class="tv-led"></span>TopClass TV Smart Interface</span>
-              <span style="color:#7dd3fc; font-weight:700;">LIVE TV &bull; VOD &bull; SETTINGS</span>
-            </div>
-          </div>
-          <div class="tv-stand"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Platform Trust Strip -->
-    <section class="platform-strip">
       <div class="container">
-        <div class="strip-box">
-          <span class="strip-label">Engineered For</span>
-          <div class="strip-badges">
-            <span class="strip-badge">Android &amp; Android TV</span>
-            <span class="strip-badge">iPhone &amp; iPad</span>
-            <span class="strip-badge">Apple TV (tvOS)</span>
-            <span class="strip-badge">LG webOS</span>
-            <span class="strip-badge">Samsung Tizen</span>
-            <span class="strip-badge">Roku TV</span>
+        <div class="hero-glass-shell">
+          <div class="hero-grid">
+            <div>
+              <h1>Watch Without Limits.<br><span class="highlight">Organize Like a Pro.</span></h1>
+              <p class="lead">
+                Zero-blackout screen resize, instant 24-hour local cache, complete Live TV &amp; VOD channel and folder management, and nonstop Season-to-Season VOD Auto-Play across LG, Samsung, Apple TV, Android, iOS, and Roku.
+              </p>
+
+              <div class="hero-chip-row">
+                <span class="neon-chip red">&#9654; Live TV Move &amp; Hide</span>
+                <span class="neon-chip sky">&#8635; VOD Season Auto-Play</span>
+                <span class="neon-chip glass">&#9733; Search &amp; Favorites</span>
+              </div>
+
+              <div class="cta-row">
+                <a href="#experience" class="btn-primary">
+                  <span>Explore Features</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+                <a href="#support" class="btn-secondary">Contact Support</a>
+              </div>
+            </div>
+
+            <!-- Real TopClass TV App Photo -->
+            <div class="tv-stage" aria-label="TopClass TV Real App Interface Preview">
+              <div class="tv-glow"></div>
+              <div class="tv-frame">
+                <div class="tv-screen-photo-wrap">
+                  <img src="assets/app-preview.jpg" alt="TopClass TV App — Live TV, VOD, and Settings" class="tv-screen-photo">
+                </div>
+                <div class="tv-screen-caption">
+                  <span><span class="tv-led"></span>TopClass TV Smart Interface</span>
+                  <span style="color:#7dd3fc;">LIVE TV &bull; VOD &bull; SETTINGS</span>
+                </div>
+              </div>
+            </div>
           </div>
+        </div>
+
+        <!-- Dual Neon Glow Feature Engines -->
+        <div id="engines" class="dual-engine-grid">
+          <article class="engine-card red-glow">
+            <div class="engine-kicker">Live TV Engine</div>
+            <h3>Total Channel &amp; Category Freedom</h3>
+            <ul class="engine-list">
+              <li><span class="engine-check">&#10003;</span><span><strong>Instant Search &amp; Favorites:</strong> Find any channel immediately and pin your go-to channels to Favorites.</span></li>
+              <li><span class="engine-check">&#10003;</span><span><strong>Hide Channels &amp; Hide Folders:</strong> Hide clutter anytime — and unhide folders right back to their exact original spot.</span></li>
+              <li><span class="engine-check">&#10003;</span><span><strong>Move Channels &amp; Categories:</strong> Reorder individual channels and bring bottom categories straight to the top.</span></li>
+              <li><span class="engine-check">&#10003;</span><span><strong>Zero-Blackout &amp; Catch-Up:</strong> Resize smoothly between preview and fullscreen without blackouts, plus EPG Archive support.</span></li>
+            </ul>
+          </article>
+
+          <article class="engine-card sky-glow">
+            <div class="engine-kicker">VOD Binge Engine</div>
+            <h3>Automatic Season-to-Season Flow</h3>
+            <ul class="engine-list">
+              <li><span class="engine-check">&#10003;</span><span><strong>Continuous Episode Playback:</strong> Automatically plays Episode 1 &rarr; Episode 2 &rarr; Episode 3 without touching the remote.</span></li>
+              <li><span class="engine-check">&#10003;</span><span><strong>Automatic Next Season:</strong> When Season 1 ends, automatically transitions into Season 2, then Season 3 seamlessly.</span></li>
+              <li><span class="engine-check">&#10003;</span><span><strong>Clean Finale Auto-Stop:</strong> Once the final episode of the last season finishes, playback stops cleanly right there.</span></li>
+              <li><span class="engine-check">&#10003;</span><span><strong>Full VOD Customization:</strong> Search movies &amp; series, pin Favorites, Hide folders, and Move categories up or down.</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Prominent No-Server Disclaimer -->
+        <div class="notice-box">
+          <strong>Important Notice — Media Player Only (No Server Provided):</strong> TopClass TV is strictly a standalone media player software application. We do <strong>NOT</strong> provide, host, sell, supply, or stream any IPTV server, portal, TV channels, movies, playlists, or subscriptions. Users must connect their own legally authorized media server.
         </div>
       </div>
     </section>
 
-    <!-- Interactive Experience Showcase (Live TV + VOD Auto-Play + Cloud Sync) -->
+    <!-- Interactive Real-Panel 3 Red Tiles Showcase -->
     <section id="experience" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker">Inside TopClass TV</span>
-          <h2>Complete Control Over Live TV &amp; VOD</h2>
-          <p>Switch tabs to see how TopClass TV keeps your Live TV channels, Movies, and Series organized and effortless on every screen.</p>
+          <span class="section-kicker">Inside Your TopClass TV Panel</span>
+          <h2>Tap Any Tile to Explore Every Built-In Control</h2>
+          <p>Simple, fast, living-room navigation designed around three iconic tiles — Live TV, VOD, and Settings.</p>
         </div>
 
-        <!-- Iconic 3 Red App Tiles Matching Real TopClass TV Panel -->
         <div class="app-tiles-showcase" role="tablist" aria-label="TopClass TV Main Tiles">
-          <button type="button" class="app-tile-card active" data-tab="tab-livetv" onclick="switchShowcase('tab-livetv', this)">
-            <svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
-              <polygon points="22,14 52,32 22,50" rx="4"/>
-            </svg>
-            <span class="app-tile-title">LIVE TV</span>
-            <span class="app-tile-sub">Watch Live Television</span>
+          <button type="button" class="app-tile-photo-btn active" data-tab="tab-livetv" onclick="switchShowcase('tab-livetv', this)" aria-label="LIVE TV — Watch Live Television">
+            <img src="assets/tile-livetv.png" alt="LIVE TV — Watch Live Television">
           </button>
 
-          <button type="button" class="app-tile-card" data-tab="tab-vod" onclick="switchShowcase('tab-vod', this)">
-            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="29" cy="29" r="19"/>
-              <circle cx="29" cy="29" r="4.5" fill="currentColor"/>
-              <circle cx="29" cy="17.5" r="3.2" fill="currentColor"/>
-              <circle cx="29" cy="40.5" r="3.2" fill="currentColor"/>
-              <circle cx="17.5" cy="29" r="3.2" fill="currentColor"/>
-              <circle cx="40.5" cy="29" r="3.2" fill="currentColor"/>
-              <path d="M36 46c8 1 15-3 21-9v11c-6 6-14 8-24 6"/>
-            </svg>
-            <span class="app-tile-title">VOD</span>
-            <span class="app-tile-sub">Movies &amp; Auto-Seasons</span>
+          <button type="button" class="app-tile-photo-btn" data-tab="tab-vod" onclick="switchShowcase('tab-vod', this)" aria-label="VOD — Movies and Series">
+            <img src="assets/tile-vod.png" alt="VOD — Movies &amp; Series">
           </button>
 
-          <button type="button" class="app-tile-card" data-tab="tab-sync" onclick="switchShowcase('tab-sync', this)">
-            <svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
-              <path d="M54.5 36.2v-8.4l-6.1-1.7a17 17 0 0 0-1.9-4.5l3.1-5.5-5.9-5.9-5.5 3.1a17 17 0 0 0-4.5-1.9L32 5.3h-8.4l-1.7 6.1a17 17 0 0 0-4.5 1.9l-5.5-3.1-5.9 5.9 3.1 5.5a17 17 0 0 0-1.9 4.5L1.1 27.8v8.4l6.1 1.7a17 17 0 0 0 1.9 4.5L6 47.9l5.9 5.9 5.5-3.1a17 17 0 0 0 4.5 1.9l1.7 6.1H32l1.7-6.1a17 17 0 0 0 4.5-1.9l5.5 3.1 5.9-5.9-3.1-5.5a17 17 0 0 0 1.9-4.5l6.1-1.7zM27.8 41a9 9 0 1 1 0-18 9 9 0 0 1 0 18z" transform="translate(4.2 0)"/>
-            </svg>
-            <span class="app-tile-title">Settings</span>
-            <span class="app-tile-sub">Cache, PIN &amp; Sync</span>
+          <button type="button" class="app-tile-photo-btn" data-tab="tab-sync" onclick="switchShowcase('tab-sync', this)" aria-label="Settings">
+            <img src="assets/tile-settings.png" alt="Settings">
           </button>
         </div>
 
-        <!-- Tab 1: Live TV (Default Active, matching blue focus ring on LIVE TV tile) -->
+        <!-- Tab 1: Live TV -->
         <div id="tab-livetv" class="showcase-panel active">
           <div>
-            <span class="device-badge">Complete Live TV Setup</span>
-            <h3 style="margin:14px 0 10px; font-size:26px;">Every Live TV Tool Built Right In</h3>
+            <span class="device-badge">Complete Live TV Suite</span>
+            <h3 style="margin:14px 0 10px; font-size:26px;">Every Live TV Control at Your Fingertips</h3>
             <p style="margin:0; color:var(--text-soft); font-size:15px;">
-              Shape your Live TV guide exactly how your family watches — with instant search, custom ordering, hidden folders, and smooth zero-blackout resizing.
+              Keep your Live TV guide neat, personal, and ultra-responsive with instant search, custom category order, and zero-blackout fullscreen switching.
             </p>
             <ul class="check-list">
-              <li><span class="check-icon">&#10003;</span><span><strong>Instant Search &amp; Favorites:</strong> Find any channel in seconds and save your top channels into Favorites.</span></li>
-              <li><span class="check-icon">&#10003;</span><span><strong>Hide Channels &amp; Hide Folders:</strong> Hide unwanted channels or full categories, and unhide them later right back into their original slot.</span></li>
-              <li><span class="check-icon">&#10003;</span><span><strong>Move Channels &amp; Categories:</strong> Reorder individual channels and move your favorite categories from the bottom straight to the top.</span></li>
-              <li><span class="check-icon">&#10003;</span><span><strong>Catch-Up &amp; Zero-Blackout Screen:</strong> Switch smoothly between small preview and fullscreen without black screens, plus EPG Archive support.</span></li>
+              <li><span class="check-icon">&#10003;</span><span><strong>Move Categories &amp; Channels:</strong> Bring your favorite folders from the bottom straight to #1.</span></li>
+              <li><span class="check-icon">&#10003;</span><span><strong>Smart Hide &amp; Restore:</strong> Hide channels or entire folders — unhiding places them back in their original slot.</span></li>
+              <li><span class="check-icon">&#10003;</span><span><strong>Search, Favorites &amp; Catch-Up:</strong> Fast search, one-tap Favorites, and EPG Archive support.</span></li>
             </ul>
           </div>
           <div class="flow-visual">
-            <div class="flow-row glow">
-              <span>Category #12 &rarr; Moved to Top (#1)</span>
-              <span class="flow-tag green">&#8593; Reordered</span>
-            </div>
-            <div class="flow-row">
-              <span>Channel Search &bull; Instant Match</span>
-              <span class="flow-tag">Fast Filter</span>
-            </div>
-            <div class="flow-row">
-              <span>Favorites &bull; One-Click Access</span>
-              <span class="flow-tag green">&#9733; Saved</span>
-            </div>
-            <div class="flow-row">
-              <span>Hidden Folders &amp; Channels</span>
-              <span class="flow-tag amber">Unhide to Original Spot</span>
-            </div>
+            <div class="flow-row glow"><span>Category #12 &rarr; Moved to Top (#1)</span><span class="flow-tag red">&#8593; Reordered</span></div>
+            <div class="flow-row"><span>Channel Search &bull; Instant Match</span><span class="flow-tag">Fast Filter</span></div>
+            <div class="flow-row"><span>Favorites &bull; One-Click Access</span><span class="flow-tag red">&#9733; Saved</span></div>
+            <div class="flow-row"><span>Hidden Folders &amp; Channels</span><span class="flow-tag amber">Unhide to Original Spot</span></div>
           </div>
         </div>
 
         <!-- Tab 2: VOD -->
         <div id="tab-vod" class="showcase-panel">
           <div>
-            <span class="device-badge">Hands-Free Binge Viewing</span>
-            <h3 style="margin:14px 0 10px; font-size:26px;">Continuous Series &amp; Season Auto-Play</h3>
+            <span class="device-badge">Hands-Free VOD Auto-Play</span>
+            <h3 style="margin:14px 0 10px; font-size:26px;">Nonstop Episodes &amp; Seasons — Zero Effort</h3>
             <p style="margin:0; color:var(--text-soft); font-size:15px;">
-              Never reach for the remote between episodes. TopClass TV plays straight through your series — and gives you the exact same search, favorites, hide, and move controls right inside VOD.
+              Enjoy uninterrupted series marathons plus the exact same search, favorites, hide folder, and reorder tools across Movies &amp; Series.
             </p>
             <ul class="check-list">
-              <li><span class="check-icon">&#10003;</span><span><strong>Episode-to-Episode Flow:</strong> Automatically plays from Episode 1 to Episode 2, Episode 3, and beyond without interruption.</span></li>
-              <li><span class="check-icon">&#10003;</span><span><strong>Automatic Next Season:</strong> When Season 1 finishes, TopClass TV transitions smoothly into Season 2, then Season 3 automatically.</span></li>
-              <li><span class="check-icon">&#10003;</span><span><strong>Clean Auto-Stop:</strong> When the final episode of the last season ends, playback stops cleanly right there.</span></li>
-              <li><span class="check-icon">&#10003;</span><span><strong>Full VOD Customization:</strong> Search movies &amp; series, add Favorites, Hide folders, and Move categories up or down anytime.</span></li>
+              <li><span class="check-icon">&#10003;</span><span><strong>Auto-Next Episode:</strong> Plays Episode 1 &rarr; Episode 2 &rarr; Episode 3 smoothly back-to-back.</span></li>
+              <li><span class="check-icon">&#10003;</span><span><strong>Auto-Next Season:</strong> Continues automatically from Season 1 &rarr; Season 2 &rarr; Season 3.</span></li>
+              <li><span class="check-icon">&#10003;</span><span><strong>Clean Finale Stop:</strong> Stops smoothly at the end of the final season without unwanted loops.</span></li>
             </ul>
           </div>
           <div class="flow-visual">
-            <div class="flow-row glow">
-              <span>Season 1 &bull; Ep 1 &rarr; Ep 2 &rarr; Final Ep</span>
-              <span class="flow-tag green">Auto-Playing</span>
-            </div>
-            <div class="flow-row glow">
-              <span>Season 2 &bull; Ep 1 &rarr; Ep 2 &rarr; Final Ep</span>
-              <span class="flow-tag">Auto Next Season</span>
-            </div>
-            <div class="flow-row">
-              <span>Season 3 &bull; Ep 1 &rarr; Final Episode</span>
-              <span class="flow-tag">Auto Continues</span>
-            </div>
-            <div class="flow-row">
-              <span>Series Finale Reached</span>
-              <span class="flow-tag amber">Cleanly Stops</span>
-            </div>
+            <div class="flow-row glow"><span>Season 1 &bull; Ep 1 &rarr; Ep 2 &rarr; Finale</span><span class="flow-tag red">Auto-Playing</span></div>
+            <div class="flow-row glow"><span>Season 2 &bull; Ep 1 &rarr; Ep 2 &rarr; Finale</span><span class="flow-tag">Auto Next Season</span></div>
+            <div class="flow-row"><span>Season 3 &bull; Ep 1 &rarr; Final Episode</span><span class="flow-tag">Auto Continues</span></div>
+            <div class="flow-row"><span>Last Season Finished</span><span class="flow-tag amber">Cleanly Stops</span></div>
           </div>
         </div>
 
-        <!-- Tab 3: Cache & Sync -->
+        <!-- Tab 3: Settings & Sync -->
         <div id="tab-sync" class="showcase-panel">
           <div>
-            <span class="device-badge">Speed &amp; Reliability</span>
-            <h3 style="margin:14px 0 10px; font-size:26px;">Instant Startup &amp; Saved Preferences</h3>
+            <span class="device-badge">24h Cache &amp; Cloud Sync</span>
+            <h3 style="margin:14px 0 10px; font-size:26px;">Instant Open &amp; Protected Preferences</h3>
             <p style="margin:0; color:var(--text-soft); font-size:15px;">
-              Built so you never waste time waiting for lists to reload or reorganizing folders twice.
+              Built so lists open instantaneously and your custom folder layout stays safe even if you reinstall the app.
             </p>
             <ul class="check-list">
-              <li><span class="check-icon">&#10003;</span><span><strong>24-Hour Local Catalog Cache:</strong> Live TV and VOD lists open instantaneously from local storage instead of re-fetching every visit.</span></li>
-              <li><span class="check-icon">&#10003;</span><span><strong>Cloud Folder Order Sync:</strong> Your latest folder order and hidden categories stay backed up cleanly across app updates and reinstalls.</span></li>
-              <li><span class="check-icon">&#10003;</span><span><strong>Built-In Parental PIN &amp; Tools:</strong> Lock categories with a PIN and check connection health anytime with Speed Test &amp; Diagnostics.</span></li>
+              <li><span class="check-icon">&#10003;</span><span><strong>24-Hour Local Catalog Cache:</strong> Live TV &amp; VOD load immediately from local storage without waiting every time.</span></li>
+              <li><span class="check-icon">&#10003;</span><span><strong>Cloud Folder Order Sync:</strong> Your latest folder order and hidden categories restore automatically after reinstall.</span></li>
+              <li><span class="check-icon">&#10003;</span><span><strong>Parental PIN &amp; Speed Test:</strong> Lock sensitive folders with a PIN and check network speed right inside Settings.</span></li>
             </ul>
           </div>
           <div class="flow-visual">
-            <div class="flow-row glow">
-              <span>Live TV &amp; VOD Catalog Cache</span>
-              <span class="flow-tag green">24h Instant Load</span>
-            </div>
-            <div class="flow-row">
-              <span>Custom Folder Order Backup</span>
-              <span class="flow-tag">Cloud Synced</span>
-            </div>
-            <div class="flow-row">
-              <span>Parental Control &amp; Diagnostics</span>
-              <span class="flow-tag amber">Built-In</span>
-            </div>
+            <div class="flow-row glow"><span>Live TV &amp; VOD Local Cache</span><span class="flow-tag red">24h Instant Load</span></div>
+            <div class="flow-row"><span>Folder Order &amp; Hidden Backup</span><span class="flow-tag">Cloud Synced</span></div>
+            <div class="flow-row"><span>Parental Control PIN &amp; Speed Test</span><span class="flow-tag amber">Built-In</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- All Features Grid -->
-    <section id="features" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker">Why Choose TopClass TV</span>
-          <h2>Crafted for Speed, Simplicity &amp; Control</h2>
-          <p>Clean visuals, snappy remote response, and thoughtful controls across Live TV and VOD.</p>
-        </div>
-        <div class="grid-3">
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            </div>
-            <h3>Zero-Blackout Screen Resize</h3>
-            <p>Toggle smoothly between preview and fullscreen with native hardware acceleration and ultra-fast channel startup.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
-            </div>
-            <h3>VOD Auto-Next Season</h3>
-            <p>Plays seamlessly from episode to episode and season to season (S1 &rarr; S2 &rarr; S3), stopping cleanly when the series finishes.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg>
-            </div>
-            <h3>Move Channels &amp; Categories</h3>
-            <p>Reorder channels and move your favorite categories from the bottom straight to the top in both Live TV and VOD.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
-            </div>
-            <h3>Hide Channels &amp; Folders</h3>
-            <p>Hide clutter in Live TV or VOD and restore unhidden folders right back to their exact original position.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            </div>
-            <h3>Fast Search &amp; Favorites</h3>
-            <p>Instantly search Live TV channels, movies, and series, and pin favorites for one-tap access on TV or phone.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-            </div>
-            <h3>Parental PIN &amp; Catch-Up</h3>
-            <p>Protect categories with Parental Control, watch EPG Catch-Up Archive, and run built-in Speed Test &amp; Diagnostics.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Supported Platforms (Informational Only — No Direct Downloads) -->
+    <!-- Supported Platforms (Informational Only) -->
     <section id="devices" class="section">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker">Universal Compatibility</span>
           <h2>One Familiar Experience on Every Device</h2>
-          <p>Purpose-built for modern Smart TVs, streaming boxes, and mobile screens across your home.</p>
+          <p>Engineered for Smart TVs, streaming boxes, phones, and tablets across your home.</p>
         </div>
         <div class="grid-3">
           <article class="card">
             <span class="device-badge">Android &amp; Google TV</span>
-            <h3 style="margin-top:14px;">Android &amp; Android TV</h3>
-            <p>Smooth native ExoPlayer playback for Android phones, tablets, Android TV, Google TV, and streaming boxes (Android 7+).</p>
+            <h3>Android &amp; Android TV</h3>
+            <p>Smooth native ExoPlayer playback for Android phones, tablets, Android TV, Google TV, and streaming boxes.</p>
           </article>
           <article class="card">
             <span class="device-badge">Apple iOS</span>
-            <h3 style="margin-top:14px;">iPhone &amp; iPad</h3>
-            <p>Clean, responsive touchscreen interface crafted for iPhones and iPads with crisp video playback.</p>
+            <h3>iPhone &amp; iPad</h3>
+            <p>Clean, responsive touchscreen interface crafted for iPhones and iPads with crisp hardware-accelerated video.</p>
           </article>
           <article class="card">
             <span class="device-badge">Native SwiftUI tvOS</span>
-            <h3 style="margin-top:14px;">Apple TV</h3>
-            <p>Native SwiftUI tvOS experience with Siri Remote focus navigation, AVPlayer, and seamless fullscreen resize.</p>
+            <h3>Apple TV</h3>
+            <p>Native SwiftUI tvOS experience with Siri Remote navigation, AVPlayer, and instant zero-blackout resize.</p>
           </article>
           <article class="card">
             <span class="device-badge">LG Smart TV</span>
-            <h3 style="margin-top:14px;">LG webOS</h3>
-            <p>Living-room HD/4K layout built for LG webOS Smart TVs with Magic Remote and stable hardware pairing.</p>
+            <h3>LG webOS</h3>
+            <p>Living-room HD/4K layout tailored for LG webOS Smart TVs with Magic Remote and stable device pairing.</p>
           </article>
           <article class="card">
             <span class="device-badge">Samsung Smart TV</span>
-            <h3 style="margin-top:14px;">Samsung Tizen</h3>
-            <p>Officially signed Samsung Smart TV experience with full Tizen remote handling and hardware device pairing.</p>
+            <h3>Samsung Tizen</h3>
+            <p>Officially signed Samsung Smart TV app with full Tizen remote controls and reliable hardware pairing.</p>
           </article>
           <article class="card">
             <span class="device-badge">Roku Streaming</span>
-            <h3 style="margin-top:14px;">Roku TV &amp; Sticks</h3>
-            <p>Lightweight native BrightScript experience built for Roku Express, Streaming Stick, Ultra, and Roku Smart TVs.</p>
+            <h3>Roku TV &amp; Sticks</h3>
+            <p>Lightweight native BrightScript experience built for Roku Express, Streaming Stick, Ultra, and Roku TVs.</p>
           </article>
-        </div>
-
-        <div class="notice-box">
-          <strong>Important Notice (Media Player Only):</strong> TopClass TV is strictly a standalone media player software application. TopClass TV does <strong>not</strong> host, sell, stream, or provide any TV channels, movies, playlists, or copyrighted media content. Users must connect their own legally authorized media portal.
         </div>
       </div>
     </section>
@@ -363,25 +260,25 @@
         </div>
         <div class="faq-list">
           <details class="faq-item" open>
+            <summary>Does TopClass TV provide any IPTV server, channels, or movies?</summary>
+            <div class="faq-body">
+              <strong>No.</strong> TopClass TV is strictly a media player application. We do <strong>NOT</strong> provide, host, sell, or supply any IPTV server, portal, TV channels, VOD libraries, playlists, or subscriptions.
+            </div>
+          </details>
+          <details class="faq-item">
             <summary>How does VOD Series &amp; Season Auto-Play work?</summary>
             <div class="faq-body">
-              When watching a series in VOD, TopClass TV automatically advances from Episode 1 to Episode 2, Episode 3, and through the end of the season — then continues smoothly into Season 2 and Season 3, stopping cleanly once the final episode of the last season ends.
+              When watching a series in VOD, TopClass TV automatically advances from Episode 1 to Episode 2, Episode 3, and straight into Season 2 and Season 3 — stopping cleanly once the final episode of the last season ends.
             </div>
           </details>
           <details class="faq-item">
             <summary>Can I hide folders, reorder channels, and move categories up or down?</summary>
             <div class="faq-body">
-              Yes! In both Live TV and VOD, you can search instantly, pin Favorites, hide channels or entire folders, unhide them back to their original position, and move categories from the bottom straight to the top.
+              Yes! In both Live TV and VOD, you can search instantly, pin Favorites, hide channels or full folders, unhide them right back to their original position, and move categories from the bottom straight to the top.
             </div>
           </details>
           <details class="faq-item">
-            <summary>Does TopClass TV include channels or movies?</summary>
-            <div class="faq-body">
-              No. TopClass TV is strictly a media player application. It does not include, sell, or provide any TV channels, VOD libraries, or playlists.
-            </div>
-          </details>
-          <details class="faq-item">
-            <summary>How can I ask a question or reach Support?</summary>
+            <summary>How can I ask a question or contact Support?</summary>
             <div class="faq-body">
               Simply send your question using the online Support form below and our team will reply directly to your email.
             </div>
@@ -390,7 +287,7 @@
       </div>
     </section>
 
-    <!-- Online Support Form (Forwards Privately — No Email/Phone/WhatsApp Shown) -->
+    <!-- Online Support Form (Private Email Forwarding Only) -->
     <section id="support" class="section">
       <div class="container">
         <div class="support-card">
@@ -398,7 +295,7 @@
             <span class="eyebrow"><span class="eyebrow-dot"></span> Online Support</span>
             <h2 style="margin:0 0 12px; font-size:30px; line-height:1.18;">Have a Question? Ask Us Online</h2>
             <p style="margin:0; color:var(--text-soft); font-size:15px;">
-              Ask anything about TopClass TV features, Smart TV compatibility, or app setup. Your question goes straight to our support team and we reply directly to your inbox.
+              Ask anything about TopClass TV features, Smart TV compatibility, or app setup. Your question forwards directly to our support inbox and we reply right back to your email.
             </p>
             <div class="contact-list">
               <div class="contact-pill">
@@ -432,7 +329,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>&copy; <span id="yr"></span> TopClass TV. All rights reserved. Media Player Application Only.</div>
+      <div>&copy; <span id="yr"></span> TopClass TV. All rights reserved. Media Player Application Only — No Server Provided.</div>
       <div class="footer-links">
         <a href="index.html">Home</a>
         <a href="privacy.html">Privacy Policy</a>
@@ -450,7 +347,7 @@
     function closeMobileNav() { mobileDrawer.classList.remove('open'); }
 
     function switchShowcase(tabId, btn) {
-      document.querySelectorAll('.app-tile-card, .tab-pill').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.app-tile-photo-btn, .app-tile-card').forEach(b => b.classList.remove('active'));
       document.querySelectorAll('.showcase-panel').forEach(p => p.classList.remove('active'));
       if (btn) btn.classList.add('active');
       const panel = document.getElementById(tabId);
@@ -478,17 +375,17 @@
         if (res.ok) {
           supportForm.reset();
           supStatus.style.display = 'block';
-          supStatus.style.background = 'rgba(34, 197, 94, 0.14)';
-          supStatus.style.border = '1px solid rgba(34, 197, 94, 0.45)';
-          supStatus.style.color = '#86efac';
+          supStatus.style.background = 'rgba(56, 189, 248, 0.16)';
+          supStatus.style.border = '1px solid rgba(56, 189, 248, 0.5)';
+          supStatus.style.color = '#bae6fd';
           supStatus.textContent = 'Thank you! Your question has been sent to our support team.';
         } else {
           throw new Error('Failed to send');
         }
       } catch (_) {
         supStatus.style.display = 'block';
-        supStatus.style.background = 'rgba(239, 68, 68, 0.14)';
-        supStatus.style.border = '1px solid rgba(239, 68, 68, 0.45)';
+        supStatus.style.background = 'rgba(239, 68, 68, 0.16)';
+        supStatus.style.border = '1px solid rgba(239, 68, 68, 0.5)';
         supStatus.style.color = '#fca5a5';
         supStatus.textContent = 'Could not send right now. Please try again in a moment.';
       } finally {
