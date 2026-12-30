@@ -310,13 +310,11 @@
           </div>
 
           <form class="contact-form" id="supportForm" method="POST">
-            <input type="hidden" name="_subject" value="New TopClass TV Website Support Question">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+            <input type="text" name="_honey" id="supHoney" style="display:none" tabindex="-1" autocomplete="off">
 
             <input type="text" name="name" id="supName" placeholder="Your Name" required>
             <input type="email" name="email" id="supEmail" placeholder="Your Email Address (for our reply)" required>
+            <input type="tel" name="phone" id="supPhone" placeholder="Phone / Contact Number (Optional)">
             <input type="text" name="device" id="supDevice" placeholder="Device (e.g., LG TV, Samsung TV, Android, Apple TV, Roku)">
             <textarea name="message" id="supMessage" rows="4" placeholder="Write your question here..." required></textarea>
             <button type="submit" class="btn-primary" id="supSubmitBtn">Send Question</button>
@@ -354,40 +352,63 @@
       if (panel) panel.classList.add('active');
     }
 
-    const SUPPORT_FORWARD_ENDPOINT = 'https://formsubmit.co/ajax/free2airs1@gmail.com';
+    // Paste your deployed Google Apps Script Web App URL (from google-apps-script-support.gs)
+    const SUPPORT_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxFX98ae-XDetI5_cWjku6wveJElGv_6BasmF5Wwd8g06-cTHaOOgGR8fjaI9My_Pxh/exec';
     const supportForm = document.getElementById('supportForm');
     const supBtn = document.getElementById('supSubmitBtn');
     const supStatus = document.getElementById('supStatus');
 
+    function showSupportStatus(ok, text) {
+      supStatus.style.display = 'block';
+      supStatus.style.background = ok ? 'rgba(56, 189, 248, 0.16)' : 'rgba(239, 68, 68, 0.16)';
+      supStatus.style.border = ok ? '1px solid rgba(56, 189, 248, 0.5)' : '1px solid rgba(239, 68, 68, 0.5)';
+      supStatus.style.color = ok ? '#bae6fd' : '#fca5a5';
+      supStatus.textContent = text;
+    }
+
     supportForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       supStatus.style.display = 'none';
+
+      if (!SUPPORT_SCRIPT_URL || SUPPORT_SCRIPT_URL.includes('PASTE_YOUR_GOOGLE_APPS_SCRIPT')) {
+        showSupportStatus(false, 'Support form endpoint is not configured yet. Please paste the Google Apps Script Web App URL.');
+        return;
+      }
+
       supBtn.disabled = true;
       supBtn.textContent = 'Sending...';
 
       try {
-        const formData = new FormData(supportForm);
-        const res = await fetch(SUPPORT_FORWARD_ENDPOINT, {
+        const payload = {
+          name: document.getElementById('supName').value.trim(),
+          email: document.getElementById('supEmail').value.trim(),
+          phone: document.getElementById('supPhone').value.trim(),
+          device: document.getElementById('supDevice').value.trim(),
+          message: document.getElementById('supMessage').value.trim(),
+          _honey: document.getElementById('supHoney').value.trim(),
+          source: window.location.href
+        };
+
+        const res = await fetch(SUPPORT_SCRIPT_URL, {
           method: 'POST',
-          headers: { 'Accept': 'application/json' },
-          body: formData
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload),
+          redirect: 'follow'
         });
-        if (res.ok) {
+
+        let data = null;
+        try {
+          data = await res.json();
+        } catch (_) {}
+
+        if (res.ok && data && data.ok === true) {
           supportForm.reset();
-          supStatus.style.display = 'block';
-          supStatus.style.background = 'rgba(56, 189, 248, 0.16)';
-          supStatus.style.border = '1px solid rgba(56, 189, 248, 0.5)';
-          supStatus.style.color = '#bae6fd';
-          supStatus.textContent = 'Thank you! Your question has been sent to our support team.';
+          showSupportStatus(true, 'Thank you! Your question has been sent to our support team.');
         } else {
-          throw new Error('Failed to send');
+          throw new Error((data && data.error) || 'Failed to send');
         }
-      } catch (_) {
-        supStatus.style.display = 'block';
-        supStatus.style.background = 'rgba(239, 68, 68, 0.16)';
-        supStatus.style.border = '1px solid rgba(239, 68, 68, 0.5)';
-        supStatus.style.color = '#fca5a5';
-        supStatus.textContent = 'Could not send right now. Please try again in a moment.';
+      } catch (err) {
+        showSupportStatus(false, err && err.message ? err.message : 'Could not send right now. Please try again in a moment.');
       } finally {
         supBtn.disabled = false;
         supBtn.textContent = 'Send Question';
